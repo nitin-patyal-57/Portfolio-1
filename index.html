@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <title>Nitin Patyal | Software Development Engineer & Full Stack Developer</title>
+    <meta name="description" content="Professional portfolio of Nitin Patyal, a Full Stack Developer and B.Tech Graduate specializing in React.js, Next.js, Node.js, SQL, and PostgreSQL systems.">
+    <meta name="keywords" content="Nitin Patyal, Full Stack Developer, Software Development Engineer, SDE, Web Nova Studio, React.js, Node.js, Next.js, AI Bug Predictor, India Developer">
+    <meta name="author" content="Nitin Patyal">
+    <link rel="canonical" href="https://web-nova-studio-psi.vercel.app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://web-nova-studio-psi.vercel.app/">
+    <meta property="og:title" content="Nitin Patyal | Software Development Engineer">
+    <meta property="og:description" content="B.Tech graduate and founder of Web Nova Studio. Engineering highly functional full-stack web applications.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/devicon.min.css">
+
+    <style>
+        /* ==========================================================================
+           PREMIUM HIGH-CONTRAST SYSTEM TOKENS (LIGHT SYSTEM DEFAULT)
+           ========================================================================== */
+        :root {
+            /* Palette Mapping Variables */
+            --color-white: #FFFFFF;
+            --color-light-gray: #D4D4D4;
+            --color-dark-gray: #B3B3B3;
+            --color-charcoal: #2B2B2B;
+            
+            /* Theme Defaults (Light Mode Active) */
+            --bg-primary: var(--color-white);
+            --bg-secondary: var(--color-light-gray);
+            --text-primary: var(--color-charcoal);
+            --text-secondary: var(--color-white);
+            --border-primary: var(--color-charcoal);
+            --border-muted: rgba(43, 43, 43, 0.15);
+            --card-bg: var(--color-light-gray);
+            
+            /* Typography Matrix */
+            --font-display: 'Fraunces', serif;
+            --font-interface: 'Plus Jakarta Sans', sans-serif;
+            
+            /* Physics Systems Dynamics */
+            --transition-curve: cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-duration: 0.6s;
+            --transition-smooth: all var(--transition-duration) var(--transition-curve);
+            --transition-snappy: all 0.25s var(--transition-curve);
+        }
+
+        /* HARDWARE INVERSE DARK MATRIX CONFIGURATION */
+        [data-theme="dark"] {
+            --bg-primary: var(--color-charcoal);
+            --bg-secondary: #1E1E1E;
+            --text-primary: var(--color-white);
+            --text-secondary: var(--color-charcoal);
+            --border-primary: var(--color-white);
+            --border-muted: rgba(255, 255, 255, 0.15);
+            --card-bg: #222222;
+        }
+
+        /* Core Baseline Framework Resets */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0; padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-primary);
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-interface);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.65;
+            transition: background-color var(--transition-duration) var(--transition-curve),
+                        color var(--transition-duration) var(--transition-curve);
+            position: relative;
+        }
+
+        /* Ambient Screen Grain Overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            opacity: 0.025;
+            pointer-events: none;
+            z-index: 9999;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+        }
+
+        /* Scroll Progress Metric Indicator */
+        #scroll-progress {
+            position: fixed;
+            top: 0; left: 0; width: 0%; height: 3px;
+            background-color: var(--text-primary);
+            z-index: 10005;
+            transition: width 0.1s linear;
+        }
+
+        /* Custom Easing Vector Cursor Nodes */
+        .cursor-dot {
+            width: 6px; height: 6px;
+            background-color: var(--text-primary);
+            border-radius: 50%;
+            position: fixed; pointer-events: none;
+            z-index: 10001; transform: translate(-50%, -50%);
+        }
+        .cursor-ring {
+            width: 44px; height: 44px;
+            border: 1px solid var(--text-primary);
+            border-radius: 50%;
+            position: fixed; pointer-events: none;
+            z-index: 10000; transform: translate(-50%, -50%);
+            transition: transform 0.08s linear, border-color var(--transition-snappy);
+        }
+
+        /* Layout Geometry Utilities */
+        .container {
+            width: 100%;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        section {
+            padding: 120px 0;
+            position: relative;
+            border-bottom: 1px solid var(--border-muted);
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: var(--font-display);
+            font-weight: 400;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-snappy);
+        }
+
+        /* Geometric Form Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 36px;
+            border: 1px solid var(--border-primary);
+            border-radius: 0px;
+            font-family: var(--font-interface);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            background: transparent;
+            color: var(--text-primary);
+            gap: 12px;
+        }
+
+        .btn-filled {
+            background: var(--text-primary);
+            color: var(--text-secondary);
+        }
+        .btn-filled:hover {
+            background: transparent;
+            color: var(--text-primary);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline:hover {
+            background: var(--text-primary);
+            color: var(--text-secondary);
+            transform: translateY(-2px);
+        }
+
+        /* ==========================================================================
+           TOP-LEVEL EXECUTIVE NAVIGATION FRAME
+           ========================================================================== */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            z-index: 999;
+            padding: 36px 0;
+            transition: var(--transition-smooth);
+        }
+        .navbar.scrolled {
+            padding: 22px 0;
+            background: var(--bg-primary);
+            border-bottom: 1px solid var(--border-muted);
+            backdrop-filter: blur(10px);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav-status {
+            font-size: 0.65rem;
+            font-family: var(--font-interface);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            border: 1px solid var(--border-primary);
+            padding: 4px 10px;
+            border-radius: 2px;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .pulse-node {
+            width: 6px; height: 6px;
+            background-color: var(--text-primary);
+            border-radius: 50%;
+            animation: rhythmicPulse 2s infinite ease-in-out;
+        }
+        @keyframes rhythmicPulse {
+            0%, 100% { opacity: 0.3; transform: scale(0.9); }
+            50% { opacity: 1; transform: scale(1.1); }
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            bottom: -2px; left: 0; width: 0%; height: 1.5px;
+            background-color: var(--text-primary);
+            transition: var(--transition-snappy);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .nav-utilities {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+        .theme-switch-btn {
+            background: none; border: none;
+            color: var(--text-primary);
+            cursor: pointer; display: flex; align-items: center;
+            transition: var(--transition-snappy);
+        }
+        .mobile-hamburger {
+            display: none; flex-direction: column; gap: 6px;
+            cursor: pointer; background: none; border: none;
+        }
+        .mobile-hamburger span {
+            width: 24px; height: 1.5px; background-color: var(--text-primary);
+            transition: var(--transition-snappy);
+        }
+
+        /* ==========================================================================
+           HERO SEGMENT LAYER WITH ANIMATED CIRCULAR PROFILE IMAGE
+           ========================================================================== */
+        #hero {
+            height: 100vh;
+            min-height: 750px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid var(--border-primary);
+            overflow: hidden;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            align-items: center;
+            width: 100%;
+        }
+        .hero-context {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--text-primary);
+            opacity: 0.6;
+            font-weight: 700;
+            margin-bottom: 24px;
+            display: block;
+        }
+        .hero-title {
+            font-size: 4.5rem;
+            line-height: 1.1;
+            margin-bottom: 28px;
+            color: var(--text-primary);
+        }
+        .typewriter-window {
+            font-style: italic;
+            font-weight: 300;
+            border-right: 2px solid var(--text-primary);
+            padding-right: 4px;
+        }
+        .hero-para {
+            font-size: 1.2rem;
+            color: var(--text-primary);
+            max-width: 600px;
+            line-height: 1.65;
+            margin-bottom: 40px;
+            opacity: 0.85;
+        }
+        .hero-ctas {
+            display: flex;
+            gap: 24px;
+        }
+        .hero-image-frame {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        
+        /* Premium Smooth Morphing Liquid Circle Profile Framework */
+        .profile-image-slot-circle {
+            width: 320px;
+            height: 320px;
+            border: 2px solid var(--border-primary);
+            background-color: var(--bg-secondary);
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            animation: morphicLiquidFloat 8s ease-in-out infinite;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+        }
+        .profile-image-slot-circle img {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+        @keyframes morphicLiquidFloat {
+            0% {
+                border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                border-radius: 45% 55% 50% 50% / 55% 45% 55% 45%;
+                transform: translateY(-12px) rotate(2deg);
+            }
+            100% {
+                border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+                transform: translateY(0px) rotate(0deg);
+            }
+        }
+
+        /* ==========================================================================
+           TELEMETRY METRICS LAYER
+           ========================================================================== */
+        .metrics-bar {
+            padding: 60px 0;
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-primary);
+            transition: background-color var(--transition-duration) var(--transition-curve);
+        }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+        }
+        .metric-card {
+            border-left: 1px solid var(--border-primary);
+            padding-left: 24px;
+        }
+        .metric-card h3 {
+            font-size: 3rem;
+            font-weight: 400;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        .metric-card p {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            opacity: 0.6;
+        }
+
+        /* ==========================================================================
+           DYNAMIC APPLICATION SHOWCASE PORTFOLIO MATRIX
+           ========================================================================== */
+        .section-header {
+            margin-bottom: 80px;
+        }
+        .section-flag {
+            font-size: 0.8rem;
+            color: var(--text-primary);
+            opacity: 0.6;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            display: block;
+            margin-bottom: 16px;
+        }
+        .section-title {
+            font-size: 3rem;
+            color: var(--text-primary);
+        }
+        .case-studies-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px 40px;
+        }
+        .study-card {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-primary);
+            padding-top: 32px;
+            transition: var(--transition-smooth);
+        }
+        .study-card:hover {
+            transform: translateY(-4px);
+            border-top-width: 2px;
+        }
+        .study-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 18px;
+        }
+        .study-title {
+            font-size: 2rem;
+            color: var(--text-primary);
+        }
+        .study-index {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-style: italic;
+            opacity: 0.5;
+        }
+        .study-body {
+            font-size: 1rem;
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin-bottom: 28px;
+            opacity: 0.8;
+            min-height: 72px;
+        }
+        .study-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 32px;
+        }
+        .study-tag {
+            font-size: 0.72rem;
+            font-weight: 600;
+            border: 1px solid var(--border-primary);
+            padding: 4px 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+        .study-actions {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            margin-top: auto;
+        }
+        .study-link {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .link-primary {
+            color: var(--text-primary);
+            border-bottom: 2px solid var(--text-primary);
+            padding-bottom: 2px;
+        }
+        .link-secondary {
+            color: var(--text-primary);
+            opacity: 0.5;
+        }
+        .link-secondary:hover {
+            opacity: 1;
+        }
+
+        /* ==========================================================================
+           ENTREPRENEURIAL VENTURE MODULE
+           ========================================================================== */
+        .studio-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: start;
+        }
+        .studio-packages-stack {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .package-card {
+            border: 1px solid var(--border-primary);
+            padding: 32px 24px;
+            background-color: var(--card-bg);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition-smooth);
+        }
+        .package-card:hover {
+            background-color: var(--text-primary);
+            color: var(--text-secondary);
+        }
+        .package-tier {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 8px;
+            opacity: 0.6;
+        }
+        .package-cost {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: 16px;
+        }
+
+        /* ==========================================================================
+           SPEC SHEET RUNTIME SPECIFICATIONS
+           ========================================================================== */
+        .spec-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        .spec-sheet-panel {
+            border: 1px solid var(--border-primary);
+            padding: 40px;
+            background-color: var(--card-bg);
+            transition: background-color var(--transition-duration) var(--transition-curve);
+        }
+        .spec-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border-muted);
+            font-size: 0.95rem;
+        }
+        .spec-row:last-child {
+            border-bottom: none;
+        }
+        .spec-key {
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            opacity: 0.6;
+        }
+        .spec-value {
+            font-weight: 600;
+            text-align: right;
+        }
+
+        /* ==========================================================================
+           TOOLBOX MATRIX SYSTEM
+           ========================================================================== */
+        .toolbox-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 1px;
+            background-color: var(--border-primary);
+            border: 1px solid var(--border-primary);
+        }
+        .toolbox-node {
+            background-color: var(--bg-primary);
+            padding: 40px 20px;
+            text-align: center;
+            transition: var(--transition-snappy);
+        }
+        .toolbox-node:hover {
+            background-color: var(--text-primary);
+            color: var(--text-secondary);
+        }
+        .toolbox-node i {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 14px;
+        }
+        .toolbox-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* ==========================================================================
+           COMMUNICATIONS RELAY MODULE (BOUNDARILESS ENVIRONMENT INTERFACE)
+           ========================================================================== */
+        .comms-grid {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 80px;
+        }
+        .comms-directory {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        .comms-block-label {
+            font-size: 0.8rem;
+            color: var(--text-primary);
+            opacity: 0.5;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 10px;
+            display: block;
+            font-weight: 700;
+        }
+        .comms-block-value {
+            font-size: 1.5rem;
+            font-family: var(--font-display);
+            color: var(--text-primary);
+        }
+        
+        /* Boundariless Input Controls: Absolute elimination of hard borders */
+        .comms-form {
+            display: flex;
+            flex-direction: column;
+            gap: 44px;
+        }
+        .comms-input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            position: relative;
+        }
+        .comms-input-group label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            opacity: 0.6;
+        }
+        .comms-control {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--text-primary);
+            padding: 12px 0;
+            color: var(--text-primary);
+            font-family: var(--font-interface);
+            font-size: 1.05rem;
+            transition: var(--transition-snappy);
+            border-radius: 0;
+        }
+        .comms-control:focus {
+            outline: none;
+            border-bottom-width: 2px;
+            padding-bottom: 11px;
+        }
+        .comms-control.validation-error {
+            border-bottom-color: #FF0000 !important;
+        }
+        textarea.comms-control {
+            min-height: 90px;
+            resize: vertical;
+        }
+
+        /* Footer Layer Configuration */
+        footer {
+            background: var(--bg-secondary);
+            padding: 100px 0 40px 0;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            transition: background-color var(--transition-duration) var(--transition-curve);
+        }
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 60px;
+        }
+        .footer-logo {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            margin-bottom: 16px;
+        }
+        .footer-links-wrap {
+            display: flex;
+            gap: 60px;
+        }
+        .footer-links-wrap ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .footer-links-wrap h4 {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-primary);
+            opacity: 0.4;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+        .footer-links-wrap a:hover {
+            opacity: 0.6;
+        }
+        .footer-bottom {
+            border-top: 1px solid var(--border-muted);
+            padding-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            opacity: 0.5;
+            font-weight: 500;
+        }
+
+        .back-to-top-btn {
+            position: fixed;
+            bottom: 45px; right: 45px;
+            z-index: 998;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-primary);
+            width: 50px; height: 50px;
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; opacity: 0; pointer-events: none;
+            transition: var(--transition-smooth);
+        }
+        .back-to-top-btn.visible { opacity: 1; pointer-events: auto; }
+        .back-to-top-btn:hover { background-color: var(--text-primary); }
+        .back-to-top-btn:hover svg { fill: var(--bg-secondary); }
+        .back-to-top-btn svg { width: 16px; height: 16px; fill: var(--text-primary); transition: var(--transition-snappy); }
+
+        /* ==========================================================================
+           RESPONSIVE VIEWPORT BREAKPOINTS MATRIX
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .case-studies-grid { grid-template-columns: 1fr; gap: 48px; }
+            .toolbox-grid { grid-template-columns: repeat(4, 1fr); }
+            .hero-title { font-size: 3.5rem; }
+            .studio-grid { grid-template-columns: 1fr; gap: 40px; }
+        }
+        @media (max-width: 992px) {
+            .hero-grid, .spec-split, .comms-grid { grid-template-columns: 1fr; gap: 48px; }
+            .metrics-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+            .studio-packages-stack { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 768px) {
+            .cursor-dot, .cursor-ring { display: none !important; }
+            section { padding: 120px 0; }
+            .navbar { padding: 24px 0; }
+            .nav-links {
+                position: fixed; top: 0; right: -100%; width: 85%; height: 100vh;
+                background: var(--bg-primary); flex-direction: column;
+                justify-content: center; gap: 48px; transition: right 0.45s var(--transition-curve);
+                border-left: 1px solid var(--border-primary); z-index: 998;
+            }
+            .nav-links.active { right: 0; }
+            .mobile-hamburger { display: flex; }
+            .mobile-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+            .mobile-hamburger.open span:nth-child(2) { opacity: 0; }
+            .mobile-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+            .hero-title { font-size: 2.75rem; }
+            .metrics-grid { grid-template-columns: 1fr; gap: 24px; }
+            .toolbox-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-top { flex-direction: column; gap: 48px; }
+            .footer-links-wrap { width: 100%; justify-content: space-between; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="toast-stack" id="toast-container"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                Nitin Patyal
+                <div class="nav-status">
+                    <div class="pulse-node"></div>SDE Core Active
+                </div>
+            </a>
+            
+            <div class="nav-links" id="nav-links-wrapper">
+                <a href="#hero" class="anchor-link">Index</a>
+                <a href="#projects" class="anchor-link">Case Studies</a>
+                <a href="#studio" class="anchor-link">Web Nova Studio</a>
+                <a href="#specifications" class="anchor-link">Specifications</a>
+                <a href="#toolbox" class="anchor-link">Toolbox</a>
+                <a href="#contact" class="anchor-link">Contact</a>
+            </div>
+
+            <div class="nav-utilities">
+                <button class="theme-switch-btn" id="theme-switch" aria-label="Toggle High-Contrast UI Color Map">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zm0-2V4c4.418 0 8 3.582 8 8s-3.582 8-8 8z"/></svg>
+                </button>
+                <button class="mobile-hamburger" id="hamburger" aria-label="Toggle Navigation Panel">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container hero-grid">
+            <div class="hero-info">
+                <span class="hero-context">Software Development Engineer // SDE Profile</span>
+                <h1 class="hero-title">Engineering modern apps & <span class="typewriter-window" id="typewriter-target"></span></h1>
+                <p class="hero-para">I am a Full Stack Developer and B.Tech Graduate. I match frontend design precision with scalable backends to build modern digital products.</p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-filled">Explore Case Studies</a>
+                    <a href="#contact" class="btn btn-outline">Initiate Secure Handshake</a>
+                </div>
+            </div>
+            <div class="hero-image-frame">
+                <div class="profile-image-slot-circle">
+                    <img src="ChatGPT Image Apr 27, 2026, 05_26_48 PM.png" alt="Nitin Patyal Profile Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="metrics-bar">
+        <div class="container metrics-grid">
+            <div class="metric-card">
+                <h3 class="metric-counter" data-target="8">0</h3>
+                <p>Major Projects Built</p>
+            </div>
+            <div class="metric-card">
+                <h3 class="metric-counter" data-target="1">0</h3>
+                <p>B.Tech Degree Metrics</p>
+            </div>
+            <div class="metric-card">
+                <h3 class="metric-counter" data-target="100">0</h3>
+                <p>System Data Precision %</p>
+            </div>
+            <div class="metric-card">
+                <h3 class="metric-counter" data-target="12">0</h3>
+                <p>Core Stack Modules Mastered</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-flag">Functional Deployments [01]</span>
+                <h2 class="section-title">Selected Software Architectures</h2>
+            </div>
+            <div class="case-studies-grid" id="case-studies-render-target">
+                </div>
+        </div>
+    </section>
+
+    <section id="studio">
+        <div class="container studio-grid">
+            <div>
+                <span class="section-flag">Venture Development [02]</span>
+                <h2 class="section-title" style="margin-bottom: 20px;">Web Nova Studio</h2>
+                <p style="opacity: 0.8; line-height: 1.6;">Alongside pure technical software tracks, I founded Web Nova Studio to supply functional landing configurations, comprehensive custom brand solutions, and web hosting frameworks.</p>
+            </div>
+            <div class="studio-packages-stack">
+                <div class="package-card">
+                    <div>
+                        <div class="package-tier">Starter Setup Matrix</div>
+                        <div class="package-cost">₹1,999</div>
+                    </div>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Optimized for crisp portfolios, conversion target single landing screens, and performance asset parsing tracks.</p>
+                </div>
+                <div class="package-card">
+                    <div>
+                        <div class="package-tier">Professional Core</div>
+                        <div class="package-cost">₹3,999</div>
+                    </div>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Complete corporate system profiles, deep layout responsiveness configurations, and secure data handling modules.</p>
+                </div>
+                <div class="package-card">
+                    <div>
+                        <div class="package-tier">Premium Ecosystem</div>
+                        <div class="package-cost">₹6,999</div>
+                    </div>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Full-stack custom platform applications, advanced relational structure integrations, and 24/7 technical monitoring links.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specifications">
+        <div class="container spec-split">
+            <div class="spec-narrative">
+                <div style="margin-bottom: 32px;">
+                    <span class="section-flag">System Environment Profile [03]</span>
+                    <h2 class="section-title">Personal Metrics Blueprint</h2>
+                </div>
+                <p>My core engineering strategy balances rigorous database lifecycle modeling alongside fast asynchronous interface loops. I design application layers built to survive high transaction traffic loads without structural failures.</p>
+                <div class="spec-sheet-panel">
+                    <div class="spec-row"><span class="spec-key">Full Name Registry</span><span class="spec-value">Nitin Patyal</span></div>
+                    <div class="spec-row"><span class="spec-key">Academic Credentials</span><span class="spec-value">Bachelor of Technology (B.Tech)</span></div>
+                    <div class="spec-row"><span class="spec-key">Routing Locator Base</span><span class="spec-value">Punjab // India Axis</span></div>
+                    <div class="spec-row"><span class="spec-key">Target Profile Track</span><span class="spec-value">Software Development Engineer (SDE)</span></div>
+                    <div class="spec-row"><span class="spec-key">Primary Engines Block</span><span class="spec-value">React.js, Next.js, Node.js, Express</span></div>
+                    <div class="spec-row"><span class="spec-key">Data Relational Layer</span><span class="spec-value">SQL, PostgreSQL Core Architecture</span></div>
+                </div>
+            </div>
+            
+            <div class="spec-sheet-panel">
+                <div style="margin-bottom: 24px;"><h3 style="font-size: 1.5rem;">Academic Research & Milestones</h3></div>
+                <div class="spec-row" style="flex-direction: column; align-items: flex-start; gap: 8px;">
+                    <span class="spec-key">Major Project Infrastructure Architecture</span>
+                    <p style="font-size: 0.85rem; opacity: 0.85;">Successfully built and executed the <strong>AI Bug Predictor</strong>. Designed out complete system technical logic mappings including structural DFD blueprints, comprehensive ER Diagrams, and Use Case matrices.</p>
+                </div>
+                <div class="spec-row" style="flex-direction: column; align-items: flex-start; gap: 8px; border-bottom: none;">
+                    <span class="spec-key">Intellectual Property & Patent Research</span>
+                    <p style="font-size: 0.85rem; opacity: 0.85;">Active contributor across innovative software based data handling models research. Handled patent questionnaire compilation and rigorous prior-art documentation passes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="toolbox">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-flag">Toolbox Directories [04]</span>
+                <h2 class="section-title">Monitored Stack Technologies</h2>
+            </div>
+            <div class="toolbox-grid">
+                <div class="toolbox-node"><i class="devicon-html5-plain"></i><span class="toolbox-label">HTML5 DOM</span></div>
+                <div class="toolbox-node"><i class="devicon-css3-plain"></i><span class="toolbox-label">CSS3 System</span></div>
+                <div class="toolbox-node"><i class="devicon-javascript-plain"></i><span class="toolbox-label">JavaScript ES6</span></div>
+                <div class="toolbox-node"><i class="devicon-react-original"></i><span class="toolbox-label">React Engine</span></div>
+                <div class="toolbox-node"><i class="devicon-nextjs-original-wordmark"></i><span class="toolbox-label">NextJS Frame</span></div>
+                <div class="toolbox-node"><i class="devicon-tailwindcss-plain"></i><span class="toolbox-label">Tailwind CSS</span></div>
+                <div class="toolbox-node"><i class="devicon-nodejs-plain"></i><span class="toolbox-label">NodeJS Core</span></div>
+                <div class="toolbox-node"><i class="devicon-express-original"></i><span class="toolbox-label">Express Routes</span></div>
+                <div class="toolbox-node"><i class="devicon-postgresql-plain"></i><span class="toolbox-label">PostgreSQL relational</span></div>
+                <div class="toolbox-node"><i class="devicon-git-plain"></i><span class="toolbox-label">Git Controller</span></div>
+                <div class="toolbox-node"><i class="devicon-github-original"></i><span class="toolbox-label">GitHub Space</span></div>
+                <div class="toolbox-node"><i class="devicon-vercel-line"></i><span class="toolbox-label">Vercel Deploy</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background-color: var(--bg-secondary); transition: background-color var(--transition-duration) var(--transition-curve);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-flag">Packet Transit Router [05]</span>
+                <h2 class="section-title">Open Communications Channel</h2>
+            </div>
+            
+            <div class="comms-grid">
+                <div class="comms-directory">
+                    <div class="comms-directory-block">
+                        <span class="comms-block-label">Secure Electronic Mail Endpoint</span>
+                        <a href="mailto:nitinpatyal57@gmail.com" class="comms-block-value">nitinpatyal57@gmail.com</a>
+                    </div>
+                    <div class="comms-directory-block">
+                        <span class="comms-block-label">Secure Telephone Telemetry Terminal</span>
+                        <a href="tel:+918580958113" class="comms-block-value">+91 8580958113</a>
+                    </div>
+                    <div class="comms-directory-block">
+                        <span class="comms-block-label">Development Base Hub</span>
+                        <p class="comms-block-value" style="font-size: 1.3rem;">Punjab, India Axis</p>
+                    </div>
+                </div>
+
+                <form class="comms-form" id="comms-gateway-form" action="https://formspree.io/f/mnqeogww" method="POST">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                        <div class="comms-input-group">
+                            <label for="client-name">Sender Identifier</label>
+                            <input type="text" name="name" id="client-name" class="comms-control" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="comms-input-group">
+                            <label for="client-email">Return Route Target Mail</label>
+                            <input type="email" name="_replyto" id="client-email" class="comms-control" placeholder="jane@network.com" required>
+                        </div>
+                    </div>
+                    <div class="comms-input-group">
+                        <label for="client-subject">Transaction Header Context</label>
+                        <input type="text" name="subject" id="client-subject" class="comms-control" placeholder="SDE Engineering Allocation Specification Blueprint" required>
+                    </div>
+                    <div class="comms-input-group">
+                        <label for="client-message">System Operational Requirements Statement</label>
+                        <textarea name="message" id="client-message" class="comms-control" placeholder="Outline operational scale parameters, delivery timelines metrics, structural target specifications..." required></textarea>
+                    </div>
+                    <input type="text" name="_gotcha" style="display:none">
+                    <button type="submit" class="btn btn-filled" style="align-self: flex-start;">Transmit Message Packets</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <h3 class="footer-brand-heading" style="font-family: var(--font-display); font-weight: 400; font-size: 1.8rem; margin-bottom: 16px;">Nitin Patyal // System Core</h3>
+                    <p style="max-width: 380px; opacity: 0.7; line-height: 1.65;">Full Stack software components and scalable application platform structures engineered for production environments.</p>
+                </div>
+                <div class="footer-links-wrap">
+                    <div>
+                        <h4>System Structural Index</h4>
+                        <ul>
+                            <li><a href="#hero">Base Index Coordinate</a></li>
+                            <li><a href="#projects">Software Solutions Case Studies</a></li>
+                            <li><a href="#studio">Web Nova Studio Venture</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>External Network Links</h4>
+                        <ul>
+                            <li><a href="https://github.com/nitin-patyal-57" target="_blank">GitHub Repository Node</a></li>
+                            <li><a href="https://www.linkedin.com/in/nitin-patyal-61b955290/" target="_blank">LinkedIn Corporate Directory</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nitin Patyal. Workspace telemetry streams active. All rights reserved.</p>
+                <p>Designed via Minimal Architecture High-Contrast Binary Paradigms Sheet</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top-btn" id="back-to-top" aria-label="Return Window Viewport Offset Matrix to Base Level Zero">
+        <svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+    </button>
+
+    <script>
+        /* ==========================================================================
+           COMPLETE INTEGRATED LIVE PORTFOLIO DATA HUB
+           ========================================================================== */
+        const portfolioApplicationRegistryDataset = [
+            {
+                name: "Web Nova Studio",
+                abstract: "Nitin Patyal's custom flagship web design agency and technical hub ecosystem. Optimized for flawless speed transformations, branding workflows, and layout cache stability parameters.",
+                modules: ["Next.js Server Platform", "React Systems DOM", "Tailwind CSS Architecture", "Framer Motion Interpolator"],
+                liveUrl: "https://web-nova-studio-psi.vercel.app/",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "Pink Island Ecosystem",
+                abstract: "A highly responsive interactive vector and element rendering concept pipeline built to explore decoupled client reflow states and performance metrics bounds.",
+                modules: ["React Engine Core", "Repaint Virtual Vector Stack", "Layout Pipeline Optimization Modals"],
+                liveUrl: "https://pink-island-2snu2.sites.repaint.com/",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "Dr Pepper Digital Hub",
+                abstract: "Conversion architecture interface tracking consumer interactions safely via custom runtime viewport scroll hooks and ultra clean font scaling structures.",
+                modules: ["MERN Application Paradigm Architecture", "React Framework Elements", "Node.js Environment APIs", "MongoDB Cloud Nodes"],
+                liveUrl: "https://dr-pepper-site-seven.vercel.app",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "HomeDine Application Engine",
+                abstract: "Full stack relational transactional deployment matching dynamic state persistence maps against clean, validated server routers to organize client orders safely.",
+                modules: ["ReactJS Web Client", "NodeJS Web Services APIs", "Express Framework Layer", "PostgreSQL Storage Model"],
+                liveUrl: "https://homedine-green.vercel.app/",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "Beyond Limits Node",
+                abstract: "A lightweight web metrics analytical suite organizing and presenting async server side dataset telemetry views without client execution process locks.",
+                modules: ["Next.js Hydration Core", "Tailwind Functional Utilities Layouts", "REST Architecture Framework Link"],
+                liveUrl: "https://beyond-limits-rosy.vercel.app/",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "Cozy Cup Café Concept",
+                abstract: "Custom transaction tracking workflow system checking basket array conditions inside memory insulated local spaces to preserve data lifecycles integrity.",
+                modules: ["Vanilla Javascript Modules", "Global Custom Tokens Scope CSS", "Event Triggers Pipeline Mechanics"],
+                liveUrl: "https://cozy-cup-caf.vercel.app/",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "AI Bug Predictor",
+                abstract: "Nitin Patyal's premier major B.Tech development artifact tracking code anomalies and potential syntax failures using deep internal pattern processing maps.",
+                stack: ["HTML5 Layouts", "CSS Architecture Modules", "JavaScript Core ES6", "React Framework View", "Node.js Core API Routing", "SQL Engine Data Management"],
+                modules: ["React.js Client Matrix", "Node.js API Architecture", "SQL Engine Data Mapping", "Core Logic Mappings Specs"],
+                liveUrl: "#contact",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "UrbanKicks Platform",
+                abstract: "E-commerce transactional footwear storefront built to handle item presentation structures, dynamic filtering matrix rules, and rapid layout calculation requests.",
+                modules: ["React.js Engine", "Node.js Web Framework", "JavaScript Core Framework", "SQL Server Mapping Tier"],
+                liveUrl: "https://pink-island-2snu2.sites.repaint.com/",
+                githubUrl: "https://github.com/nitin-patyal-57"
+            },
+            {
+                name: "Monster Energy Storefront",
+                abstract: "Full-stack drink e-commerce platform pairing backend storage architectures alongside custom user profile authentication nodes.",
+                modules: ["React JS View Layer", "Node.js Server Ecosystem", "PostgreSQL Cluster Tables", "JavaScript Application Frame"],
+                liveUrl: "https://dr-pepper-site-seven.vercel.app",
+                githubUrl: "https://github.com/nitinpatyal-57"
+            }
+        ];
+
+        /* ==========================================================================
+           APPLICATION INITIALIZATION INTERFACES RUNTIME
+           ========================================================================== */
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* INJECTOR RUNTIME ROUTINE FOR REAL APPLICATION RECORDS */
+            const renderingTargetGridNode = document.getElementById('case-studies-render-target');
+            if(renderingTargetGridNode) {
+                renderingTargetGridNode.innerHTML = ''; 
+                
+                portfolioApplicationRegistryDataset.forEach((projectUnitRecord, projectIndexCounter) => {
+                    const blockCardNodeElement = document.createElement('div');
+                    blockCardNodeElement.className = 'study-card';
+                    blockCardNodeElement.innerHTML = `
+                        <div>
+                            <div class="study-header">
+                                <h3 class="study-title">${projectUnitRecord.name}</h3>
+                                <span class="study-index">[0${projectIndexCounter + 1}]</span>
+                            </div>
+                            <p class="study-body">${projectUnitRecord.abstract}</p>
+                            <div class="study-pills">
+                                ${projectUnitRecord.modules.map(tagLabelPayload => `<span class="study-tag">${tagLabelPayload}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="study-actions">
+                            <a href="${projectUnitRecord.liveUrl}" target="_blank" class="study-link link-primary">Launch Operational Matrix ↗</a>
+                            <a href="${projectUnitRecord.githubUrl}" target="_blank" class="study-link link-secondary">Codebase Node Space</a>
+                        </div>
+                    `;
+                    renderingTargetGridNode.appendChild(blockCardNodeElement);
+                });
+            }
+
+            /* ==========================================================================
+               HERO VIEWPORT INTERACTIVE ASYNCHRONOUS TYPEWRITER SYSTEM MODULE
+               ========================================================================== */
+            const cyclicWordsDatasetArray = ["scalable software web servers.", "full-stack architectures.", "decoupled backends.", "predictable system features."];
+            let systemWordTrackerPointerIndex = 0;
+            let characterOffsetCursorIndex = 0;
+            let stateBooleanIsExecutingDeletionStep = false;
+            const targetedTypewriterDOMTextNodeElement = document.getElementById('typewriter-target');
+
+            function runTypewriterLifecyclePipeline() {
+                if(!targetedTypewriterDOMTextNodeElement) return;
+                
+                const executionStringPayloadTrack = cyclicWordsDatasetArray[systemWordTrackerPointerIndex];
+                if (stateBooleanIsExecutingDeletionStep) {
+                    targetedTypewriterDOMTextNodeElement.textContent = executionStringPayloadTrack.substring(0, characterOffsetCursorIndex - 1);
+                    characterOffsetCursorIndex--;
+                } else {
+                    targetedTypewriterDOMTextNodeElement.textContent = executionStringPayloadTrack.substring(0, characterOffsetCursorIndex + 1);
+                    characterOffsetCursorIndex++;
+                }
+
+                let executionSpeedMetricIntervalDelayMs = stateBooleanIsExecutingDeletionStep ? 30 : 65;
+
+                if (!stateBooleanIsExecutingDeletionStep && characterOffsetCursorIndex === executionStringPayloadTrack.length) {
+                    executionSpeedMetricIntervalDelayMs = 2200; 
+                    stateBooleanIsExecutingDeletionStep = true;
+                } else if (stateBooleanIsExecutingDeletionStep && characterOffsetCursorIndex === 0) {
+                    stateBooleanIsExecutingDeletionStep = false;
+                    systemWordTrackerPointerIndex = (systemWordTrackerPointerIndex + 1) % cyclicWordsDatasetArray.length;
+                    executionSpeedMetricIntervalDelayMs = 400; 
+                }
+
+                setTimeout(runTypewriterLifecyclePipeline, executionSpeedMetricIntervalDelayMs);
+            }
+            runTypewriterLifecyclePipeline();
+
+            /* ==========================================================================
+               LINEAR INTERPOLATION VECTOR MOUSE RING TRACKING PIPELINE
+               ========================================================================== */
+            const domCursorDotLeafNode = document.getElementById('cursor-dot');
+            const domCursorRingLeafNode = document.getElementById('cursor-ring');
+            let pointerAxisCoordinateX = 0, pointerAxisCoordinateY = 0;
+            let vectorInterpolationAxisX = 0, vectorInterpolationAxisY = 0;
+
+            document.addEventListener('mousemove', (mouseMoveEventPayloadFrame) => {
+                pointerAxisCoordinateX = mouseMoveEventPayloadFrame.clientX;
+                pointerAxisCoordinateY = mouseMoveEventPayloadFrame.clientY;
+                if(domCursorDotLeafNode) {
+                    domCursorDotLeafNode.style.top = `${pointerAxisCoordinateY}px`;
+                    domCursorDotLeafNode.style.left = `${pointerAxisCoordinateX}px`;
+                }
+            });
+
+            function renderLerpCursorExecutionLoop() {
+                vectorInterpolationAxisX += (pointerAxisCoordinateX - vectorInterpolationAxisX) * 0.14;
+                vectorInterpolationAxisY += (pointerAxisCoordinateY - vectorInterpolationAxisY) * 0.14;
+                
+                if(domCursorRingLeafNode) {
+                    domCursorRingLeafNode.style.top = `${vectorInterpolationAxisY}px`;
+                    domCursorRingLeafNode.style.left = `${vectorInterpolationAxisX}px`;
+                }
+                requestAnimationFrame(renderLerpCursorExecutionLoop);
+            }
+            renderLerpCursorExecutionLoop();
+
+            // Handle Dynamic Scales Transforms Metrics over Interactive Sub Nodes
+            document.querySelectorAll('a, button, .toolbox-node, .package-card').forEach(interactiveTargetElementNode => {
+                interactiveTargetElementNode.addEventListener('mouseenter', () => {
+                    if(domCursorRingLeafNode) {
+                        domCursorRingLeafNode.style.transform = 'translate(-50%, -50%) scale(1.35)';
+                        domCursorRingLeafNode.style.backgroundColor = getComputedStyle(document.documentElement).getPropertyValue('--text-primary').trim();
+                        domCursorRingLeafNode.style.opacity = '0.06';
+                    }
+                });
+                interactiveTargetElementNode.addEventListener('mouseleave', () => {
+                    if(domCursorRingLeafNode) {
+                        domCursorRingLeafNode.style.transform = 'translate(-50%, -50%) scale(1)';
+                        domCursorRingLeafNode.style.backgroundColor = 'transparent';
+                        domCursorRingLeafNode.style.opacity = '1';
+                    }
+                });
+            });
+
+            /* ==========================================================================
+               VIEWPORT MONITOR TRACKING MECHANISMS (SCROLL METRICS / METRIC COUNTERS)
+               ========================================================================== */
+            const targetNavbarContainerDomNode = document.getElementById('navbar');
+            const targetBackToTopDomActionBtn = document.getElementById('back-to-top');
+            
+            const metricsCounterDomNodesCollection = document.querySelectorAll('.metric-counter');
+            let booleanMetricsExecutionStateTriggerFlag = false;
+
+            function runNumericalCountersProcessingMatrix() {
+                metricsCounterDomNodesCollection.forEach(counterLeafNode => {
+                    const integerTargetCapMetricValue = parseInt(counterLeafNode.getAttribute('data-target'));
+                    let localizedRuntimeFloatValue = 0;
+                    const systemAnimationRunDurationMs = 1500;
+                    const computedStepIncrementValue = integerTargetCapMetricValue / (systemAnimationRunDurationMs / 16);
+                    
+                    const processingExecutionStep = () => {
+                        localizedRuntimeFloatValue += computedStepIncrementValue;
+                        if(localizedRuntimeFloatValue < integerTargetCapMetricValue) {
+                            counterLeafNode.textContent = Math.ceil(localizedRuntimeFloatValue) + (integerTargetCapMetricValue === 8 || integerTargetCapMetricValue === 12 ? '+' : '');
+                            setTimeout(processingExecutionStep, 16);
+                        } else {
+                            counterLeafNode.textContent = integerTargetCapMetricValue + (integerTargetCapMetricValue === 8 || integerTargetCapMetricValue === 12 ? '+' : '');
+                        }
+                    };
+                    processingExecutionStep();
+                });
+            }
+
+            window.addEventListener('scroll', () => {
+                const absoluteVerticalScrollYOffsetAxisPosition = window.scrollY;
+                
+                // Track Page Tracking Scroll Progress Line Frame Transform Indicator
+                const absoluteDocumentAxisLimitDeltaValue = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const progressPercentageRatioCalculatedValue = (absoluteVerticalScrollYOffsetAxisPosition / absoluteDocumentAxisLimitDeltaValue) * 100;
+                const scrollProgressTrackingLineElement = document.getElementById('scroll-progress');
+                if(scrollProgressTrackingLineElement) {
+                    scrollProgressTrackingLineElement.style.width = `${progressPercentageRatioCalculatedValue}%`;
+                }
+
+                // Process Top Sticky Bar Conversions
+                if(targetNavbarContainerDomNode) {
+                    if (absoluteVerticalScrollYOffsetAxisPosition > 60) targetNavbarContainerDomNode.classList.add('scrolled');
+                    else targetNavbarContainerDomNode.classList.remove('scrolled');
+                }
+
+                // Check Action Return Control Button Visibility parameters
+                if(targetBackToTopDomActionBtn) {
+                    if (absoluteVerticalScrollYOffsetAxisPosition > window.innerHeight) targetBackToTopDomActionBtn.classList.add('visible');
+                    else targetBackToTopDomActionBtn.classList.remove('visible');
+                }
+
+                // Monitor Stats Viewport Coordinates Intersection Point
+                const targetPipelineSectionWrapperNode = document.querySelector('.metrics-bar');
+                if(targetPipelineSectionWrapperNode) {
+                    const localizedBoundingRectGeometryObject = targetPipelineSectionWrapperNode.getBoundingClientRect();
+                    if(localizedBoundingRectGeometryObject.top < window.innerHeight && !booleanMetricsExecutionStateTriggerFlag) {
+                        runNumericalCountersProcessingMatrix();
+                        booleanMetricsExecutionStateTriggerFlag = true;
+                    }
+                }
+            });
+
+            if(targetBackToTopDomActionBtn) {
+                targetBackToTopDomActionBtn.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+
+            /* ==========================================================================
+               SYSTEM SUBSYSTEM: TOAST NOTIFICATIONS PIPELINE MANAGER
+               ========================================================================== */
+            function triggerNotificationToastDispatch(stringToastMessageText, stringNotificationTypeMarker = 'success') {
+                const toastMasterStackWrapperNode = document.getElementById('toast-container');
+                if(!toastMasterStackWrapperNode) return;
+
+                const instanceToastDomElementNode = document.createElement('div');
+                instanceToastDomElementNode.className = 'toast-node';
+                if(stringNotificationTypeMarker === 'error') {
+                    instanceToastDomElementNode.style.borderColor = '#FF0000';
+                }
+                instanceToastDomElementNode.innerHTML = `System Operations // ${stringToastMessageText}`;
+                toastMasterStackWrapperNode.appendChild(instanceToastDomElementNode);
+                
+                setTimeout(() => instanceToastDomElementNode.classList.add('visible'), 50);
+                setTimeout(() => {
+                    instanceToastDomElementNode.classList.remove('visible');
+                    setTimeout(() => instanceToastDomElementNode.remove(), 400);
+                }, 4000);
+            }
+
+            /* ==========================================================================
+               TRANSACTIONS LAYER: CONTACT INPUT STREAM TELEMETRY VALIDATOR
+               ========================================================================== */
+            const userContactFormDomNodeElement = document.getElementById('comms-gateway-form');
+            if(userContactFormDomNodeElement) {
+                userContactFormDomNodeElement.addEventListener('submit', async (formSubmissionEventFrame) => {
+                    const formControlInputNodesCollection = userContactFormDomNodeElement.querySelectorAll('.comms-control');
+                    let formsValidationValidityBooleanFlagState = true;
+
+                    formControlInputNodesCollection.forEach(controlInputNodeLeaf => {
+                        if(!controlInputNodeLeaf.value.trim()) {
+                            controlInputNodeLeaf.classList.add('validation-error');
+                            formsValidationValidityBooleanFlagState = false;
+                        } else {
+                            controlInputNodeLeaf.classList.remove('validation-error');
+                        }
+                    });
+
+                    if(!formsValidationValidityBooleanFlagState) {
+                        formSubmissionEventFrame.preventDefault();
+                        triggerNotificationToastDispatch("Transmission sequence terminated: Core inputs unallocated.", "error");
+                    } else {
+                        triggerNotificationToastDispatch("Form verification confirmed. Delivering packet logs to target Gmail nodes...");
+                    }
+                });
+            }
+
+            /* ==========================================================================
+               THEME LAYER CONFIGURATOR: HIGH CONTRAST HARDWARE MATRIX SWITCH
+               ========================================================================== */
+            const applicationThemeTriggerButtonNode = document.getElementById('theme-switch');
+            if(applicationThemeTriggerButtonNode) {
+                applicationThemeTriggerButtonNode.addEventListener('click', () => {
+                    const dynamicCurrentThemeStateMarker = document.documentElement.getAttribute('data-theme');
+                    if(dynamicCurrentThemeStateMarker === 'dark') {
+                        document.documentElement.removeAttribute('data-theme');
+                        triggerNotificationToastDispatch("Interface color scheme tokens mapped to: Alabaster Cream Standard");
+                    } else {
+                        document.documentElement.setAttribute('data-theme', 'dark');
+                        triggerNotificationToastDispatch("Interface color scheme tokens reversed to: Charcoal Black Inverse");
+                    }
+                });
+            }
+        });
+
+        /* ==========================================================================
+           RESPONSIVE PANEL CABINET SLIDE DRAWER MANAGEMENT SYSTEM MODULE
+           ========================================================================== */
+        const mobileHamburgerMenuTriggerDOMNode = document.getElementById('hamburger');
+        const mobileNavigationPanelLinksDirectoryBoxContainer = document.getElementById('nav-links-wrapper');
+        
+        function runMobilePanelDrawerToggleSequence() {
+            if(mobileHamburgerMenuTriggerDOMNode && mobileNavigationPanelLinksDirectoryBoxContainer) {
+                mobileHamburgerMenuTriggerDOMNode.classList.toggle('open');
+                mobileNavigationPanelLinksDirectoryBoxContainer.classList.toggle('active');
+            }
+        }
+        
+        if(mobileHamburgerMenuTriggerDOMNode) {
+            mobileHamburgerMenuTriggerDOMNode.addEventListener('click', runMobilePanelDrawerToggleSequence);
+        }
+
+        document.querySelectorAll('.anchor-link').forEach(navigationAnchorLeafLinkNode => {
+            navigationAnchorLeafLinkNode.addEventListener('click', () => {
+                if(mobileNavigationPanelLinksDirectoryBoxContainer && mobileNavigationPanelLinksDirectoryBoxContainer.classList.contains('active')) {
+                    runMobilePanelDrawerToggleSequence();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
